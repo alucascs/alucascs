@@ -1,6 +1,6 @@
 ### Olá! Eu sou André Santos 👋
 
-- 🔭 Graduando em Análise e Desenvolvimento de Sistemas pelo IFBA (Instituto federal da Bahia);
+- 🔭 Graduado em Análise e Desenvolvimento de Sistemas pelo IFBA (Instituto federal da Bahia);
 
 <div style="display: inline_block"><br>
 <img align="center" alt="André-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
